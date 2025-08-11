@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <div class="toggle-circle"></div>
+    </button>
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1 class="main-heading">Live Weather Updates</h1>
+        <p class="subtitle">Get real-time weather information for any city</p>
+    </div>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter city name" spellcheck="false">
+            <button> <img src="./images/search.png" alt="searchIcon"></button>
+        </div>
+
+        <div class="error">
+            <p>Invalid city name</p>
+        </div>
+
+        <div class="weather">
+            <img src="./images/rain.png" alt="weatherIcon" class="weather-icon">
+            <h1 class="temp">28°C</h1>
+            <h2 class="city">Rawalpindi</h2>
+            <div class="datetime">
+                <p class="date-time" id="cityDateTime">Monday, 12 Aug 2024, 3:45 PM</p>
+            </div>
+            <div class="details">
+                <div class="col">
+                    <img src="./images/humidity.png" alt="humidityIcon">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="./images/wind.png" alt="windIcon">
+                    <div>
+                        <p class="wind">15 Km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./app.js"></script>
+
+</body>
+</html>
